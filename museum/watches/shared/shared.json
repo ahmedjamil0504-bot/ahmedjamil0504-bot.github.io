@@ -1,0 +1,125 @@
+{
+ "about": "Sizes for the files in this folder. Lengths in mm, angles in degrees. Measured on photographs unless a note says otherwise.",
+ "bezelEngraving": {
+  "layout": "strip 360 deg, u=0 at 9 o'clock, clockwise from the front, top = outer edge",
+  "outerRadiusMm": 20.0,
+  "innerRadiusMm": 18.33,
+  "slopeWidthMm": 2.47,
+  "letterHeightMm": 1.63,
+  "words": [
+   {
+    "text": "ARTEPOLSO",
+    "centerDeg": 0,
+    "spanDeg": 54.0
+   },
+   {
+    "text": "ART ON THE WRIST",
+    "centerDeg": 180,
+    "spanDeg": 68.0
+   }
+  ],
+  "depthMm": 0.08,
+  "measuredSpansDeg": {
+   "ARTEPOLSO": [
+    54.1,
+    54.0,
+    53.0,
+    54.5
+   ],
+   "ART_ON_THE_WRIST": [
+    67.6,
+    67.5,
+    69.6,
+    67.5
+   ]
+  }
+ },
+ "backRingEngraving": {
+  "layout": "strip 360 deg, u=0 at image left seen from behind, clockwise, top = outer edge",
+  "outerRadiusMm": 15.65,
+  "innerRadiusMm": 13.65,
+  "slopeWidthMm": 2.47,
+  "letterHeightMm": 0.86,
+  "depthMm": 0.05,
+  "wordsDeg": {
+   "JAPANESE MOVEMENT": [
+    33.0,
+    81.5
+   ],
+   "10 ATM": [
+    171.0,
+    184.5
+   ],
+   "SAPPHIRE CRYSTAL": [
+    278.0,
+    319.0
+   ]
+  },
+  "notchCentresDeg": [
+   28,
+   87.5,
+   147.5,
+   207,
+   267.5,
+   328
+  ],
+  "notchWidthDeg": 8.0,
+  "turnDeg": {
+   "god-of-time": 0,
+   "pioneer-10": -64
+  },
+  "note": "The back is screwed in, so every watch stops at its own angle. turnDeg is added to all angles; Law of Zeus and Rise of Helios have no photograph of the back (0 is an assumption)."
+ },
+ "crownEmblem": {
+  "squareMm": 5.46,
+  "note": "square = outer diameter of the crown; emblem 73.8 % of it, measured on the crown photographs",
+  "depthMm": 0.06,
+  "turn": "the crown turns freely; emblem upright = head up"
+ },
+ "buckle-engraving": {
+  "sizeMm": [
+   24.0,
+   6.0
+  ],
+  "letterHeightMm": 1.06,
+  "textWidthMm": 11.2,
+  "depthMm": 0.06
+ },
+ "strap-stamp": {
+  "sizeMm": [
+   28.0,
+   7.0
+  ],
+  "letterHeightMm": 3.4,
+  "textWidthMm": 24.0,
+  "depthMm": 0.15
+ },
+ "strap-stamp-genuine-leather": {
+  "sizeMm": [
+   28.0,
+   7.0
+  ],
+  "letterHeightMm": 2.6,
+  "textWidthMm": 21.3,
+  "depthMm": 0.15
+ },
+ "leather": {
+  "tileMm": 24.0,
+  "grainMm": 0.3,
+  "files": [
+   "leather-white-color",
+   "leather-white-normal",
+   "leather-white-arm",
+   "leather-blue-color",
+   "leather-blue-normal",
+   "leather-blue-arm"
+  ],
+  "note": "CC0 scan (Poly Haven, leather_white), coloured and scaled to the photographed straps"
+ },
+ "movement": {
+  "squareMm": 26.0,
+  "shareFromPhotographs": 0.736,
+  "shareApproximated": 0.263,
+  "note": "approximated = under the rotor in every photograph, neutral plate metal"
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "id": "mythos",
+ "version": 1798682333,
+ "name": "Age of Mythos",
+ "origin": [
+  0,
+  0,
+  0
+ ],
+ "rotationY": 0,
+ "glb": "/museum/rooms/mythos/mythos.glb",
+ "lightmaps": [
+  {
+   "base": "/museum/rooms/mythos/lm0-base.webp",
+   "groups": "/museum/rooms/mythos/lm0-groups.webp",
+   "baseScale": 0.95,
+   "groupScale": 2.036
+  }
+ ],
+ "groups": [
+  {
+   "name": "cases, left",
+   "color": "#ffecd6",
+   "day": 0.42,
+   "night": 1.3
+  },
+  {
+   "name": "cases, right",
+   "color": "#ffecd6",
+   "day": 0.42,
+   "night": 1.3
+  },
+  {
+   "name": "sculptures and dome",
+   "color": "#ffe6c8",
+   "day": 0.45,
+   "night": 0.95
+  }
+ ],
+ "dayLevel": 1.18,
+ "nightLevel": 0.02,
+ "probe": {
+  "url": "/museum/rooms/mythos/probe.webp",
+  "position": [
+   0,
+   1.7,
+   0.6
+  ],
+  "min": [
+   -6.4,
+   0,
+   -6.4
+  ],
+  "max": [
+   6.4,
+   9,
+   8.0
+  ]
+ },
+ "floorReflect": {
+  "mesh": "floor",
+  "strength": 0.55,
+  "roughness": 0.14
+ },
+ "background": "#e9e2d6",
+ "views": [
+  {
+   "id": "entrance",
+   "label": "Age of Mythos",
+   "position": [
+    0.0,
+    1.78,
+    4.3
+   ],
+   "target": [
+    0.0,
+    1.8,
+    -3.0
+   ],
+   "fov": 44,
+   "portrait": {
+    "position": [
+     0.0,
+     1.75,
+     6.6
+    ],
+    "target": [
+     0.0,
+     1.7,
+     -3.0
+    ],
+    "fov": 40
+   }
+  }
+ ],
+ "cases": [
+  {
+   "id": "zeus",
+   "position": [
+    -2.535,
+    0.98,
+    -0.851
+   ],
+   "rotationY": 0.6109,
+   "style": "marble",
+   "prefer": "law-of-zeus",
+   "group": 0,
+   "view": {
+    "id": "case-zeus",
+    "label": "Law of Zeus",
+    "position": [
+     -1.606,
+     1.51,
+     0.476
+    ],
+    "target": [
+     -2.814,
+     1.38,
+     -0.656
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      -1.417,
+      1.57,
+      0.747
+     ],
+     "target": [
+      -2.535,
+      1.28,
+      -0.851
+     ],
+     "fov": 44
+    }
+   }
+  },
+  {
+   "id": "helios",
+   "position": [
+    -1.584,
+    0.98,
+    -1.356
+   ],
+   "rotationY": 0.3665,
+   "style": "marble",
+   "prefer": "rise-of-helios",
+   "group": 0,
+   "view": {
+    "id": "case-helios",
+    "label": "Rise of Helios",
+    "position": [
+     -1.003,
+     1.51,
+     0.156
+    ],
+    "target": [
+     -1.901,
+     1.38,
+     -1.235
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      -0.885,
+      1.57,
+      0.464
+     ],
+     "target": [
+      -1.584,
+      1.28,
+      -1.356
+     ],
+     "fov": 44
+    }
+   }
+  },
+  {
+   "id": "poseidon",
+   "position": [
+    -0.539,
+    0.98,
+    -1.617
+   ],
+   "rotationY": 0.1222,
+   "style": "marble",
+   "prefer": "control-of-poseidon",
+   "group": 0,
+   "view": {
+    "id": "case-poseidon",
+    "label": "Control of Poseidon",
+    "position": [
+     -0.341,
+     1.51,
+     -0.009
+    ],
+    "target": [
+     -0.876,
+     1.38,
+     -1.576
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      -0.301,
+      1.57,
+      0.318
+     ],
+     "target": [
+      -0.539,
+      1.28,
+      -1.617
+     ],
+     "fov": 44
+    }
+   }
+  },
+  {
+   "id": "icarus",
+   "position": [
+    0.539,
+    0.98,
+    -1.617
+   ],
+   "rotationY": -0.1222,
+   "style": "marble",
+   "prefer": "fall-of-icarus",
+   "group": 1,
+   "view": {
+    "id": "case-icarus",
+    "label": "Fall of Icarus",
+    "position": [
+     0.341,
+     1.51,
+     -0.009
+    ],
+    "target": [
+     0.201,
+     1.38,
+     -1.658
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      0.301,
+      1.57,
+      0.318
+     ],
+     "target": [
+      0.539,
+      1.28,
+      -1.617
+     ],
+     "fov": 44
+    }
+   }
+  },
+  {
+   "id": "achilles",
+   "position": [
+    1.584,
+    0.98,
+    -1.356
+   ],
+   "rotationY": -0.3665,
+   "style": "marble",
+   "prefer": "fate-of-achilles",
+   "group": 1,
+   "view": {
+    "id": "case-achilles",
+    "label": "Fate of Achilles",
+    "position": [
+     1.003,
+     1.51,
+     0.156
+    ],
+    "target": [
+     1.267,
+     1.38,
+     -1.478
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      0.885,
+      1.57,
+      0.464
+     ],
+     "target": [
+      1.584,
+      1.28,
+      -1.356
+     ],
+     "fov": 44
+    }
+   }
+  },
+  {
+   "id": "aion",
+   "position": [
+    2.535,
+    0.98,
+    -0.851
+   ],
+   "rotationY": -0.6109,
+   "style": "marble",
+   "prefer": "god-of-time",
+   "group": 1,
+   "view": {
+    "id": "case-aion",
+    "label": "God of Time",
+    "position": [
+     1.606,
+     1.51,
+     0.476
+    ],
+    "target": [
+     2.257,
+     1.38,
+     -1.046
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      1.417,
+      1.57,
+      0.747
+     ],
+     "target": [
+      2.535,
+      1.28,
+      -0.851
+     ],
+     "fov": 44
+    }
+   }
+  }
+ ],
+ "portals": [],
+ "credits": [
+  {
+   "what": "Oceanus, Thetis and Aion, scans of historic sculptures",
+   "from": "threedscans.com",
+   "licence": "Free of copyright"
+  }
+ ]
+}

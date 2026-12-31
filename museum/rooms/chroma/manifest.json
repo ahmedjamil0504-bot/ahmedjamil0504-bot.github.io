@@ -1,0 +1,412 @@
+{
+ "id": "chroma",
+ "version": 1798681056,
+ "name": "CHROMA III",
+ "origin": [
+  12.608,
+  0,
+  -9.851
+ ],
+ "rotationY": -0.90757,
+ "glb": "/museum/rooms/chroma/chroma.glb",
+ "lightmaps": [
+  {
+   "base": "/museum/rooms/chroma/lm0-base.webp",
+   "groups": "/museum/rooms/chroma/lm0-groups.webp",
+   "baseScale": 3.406,
+   "groupScale": 4.0
+  }
+ ],
+ "groups": [
+  {
+   "name": "Goblin, from below",
+   "color": "#078a58",
+   "day": 0.95,
+   "night": 0.75
+  },
+  {
+   "name": "Phantom, from both sides",
+   "color": "#183088",
+   "day": 1.05,
+   "night": 0.9
+  },
+  {
+   "name": "Samurai, from above",
+   "color": "#bd102c",
+   "day": 0.95,
+   "night": 0.75
+  }
+ ],
+ "dayLevel": 2.3,
+ "nightLevel": 0.26,
+ "probe": {
+  "url": "/museum/rooms/chroma/probe.webp",
+  "position": [
+   0,
+   1.7,
+   -4.2
+  ],
+  "min": [
+   -12.288,
+   0.0,
+   -4.132
+  ],
+  "max": [
+   12.288,
+   7.2,
+   -6.768
+  ]
+ },
+ "floorReflect": {
+  "mesh": "floor",
+  "strength": 1,
+  "roughness": 0.1
+ },
+ "background": "#070708",
+ "views": [
+  {
+   "id": "entrance",
+   "label": "CHROMA III",
+   "position": [
+    0.0,
+    1.52,
+    0.6
+   ],
+   "target": [
+    0.0,
+    1.52,
+    -6.0
+   ],
+   "fov": 42,
+   "portrait": {
+    "position": [
+     0.0,
+     1.5,
+     0.6
+    ],
+    "target": [
+     0.0,
+     1.32,
+     -6.0
+    ],
+    "fov": 46
+   }
+  },
+  {
+   "id": "strokes",
+   "label": "Three strokes",
+   "position": [
+    5.9,
+    1.55,
+    -1.2
+   ],
+   "target": [
+    -1.6,
+    2.9,
+    -8.4
+   ],
+   "fov": 50,
+   "portrait": {
+    "position": [
+     5.4,
+     1.6,
+     -0.8
+    ],
+    "target": [
+     -0.3,
+     2.3,
+     -7.0
+    ],
+    "fov": 66
+   }
+  },
+  {
+   "id": "to-hall",
+   "label": "The Rotunda",
+   "position": [
+    0.0,
+    1.6,
+    -5.0
+   ],
+   "target": [
+    0.0,
+    2.5,
+    6.0
+   ],
+   "fov": 46,
+   "portrait": {
+    "position": [
+     0.0,
+     1.6,
+     -5.0
+    ],
+    "target": [
+     0.0,
+     2.6,
+     6.0
+    ],
+    "fov": 62
+   }
+  },
+  {
+   "id": "slot",
+   "label": "Daylight",
+   "position": [
+    -4.9,
+    1.2,
+    -2.2
+   ],
+   "target": [
+    -0.2,
+    4.6,
+    -6.6
+   ],
+   "fov": 52,
+   "portrait": {
+    "position": [
+     -4.4,
+     1.3,
+     -1.4
+    ],
+    "target": [
+     -1.2,
+     4.4,
+     -6.6
+    ],
+    "fov": 64
+   }
+  }
+ ],
+ "cases": [
+  {
+   "id": "goblin",
+   "position": [
+    -1.4,
+    0.98,
+    -2.9
+   ],
+   "rotationY": 0.28,
+   "style": "concrete",
+   "prefer": "goblin",
+   "group": 0,
+   "view": {
+    "id": "case-goblin",
+    "label": "Goblin",
+    "position": [
+     -0.619,
+     1.49,
+     -1.059
+    ],
+    "target": [
+     -1.731,
+     1.41,
+     -2.759
+    ],
+    "fov": 34,
+    "portrait": {
+     "position": [
+      -0.384,
+      1.51,
+      -0.507
+     ],
+     "target": [
+      -1.4,
+      1.29,
+      -2.9
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "phantom",
+   "position": [
+    0.0,
+    0.98,
+    -3.5
+   ],
+   "rotationY": 0.0,
+   "style": "concrete",
+   "prefer": "phantom",
+   "group": 1,
+   "view": {
+    "id": "case-phantom",
+    "label": "Phantom",
+    "position": [
+     -0.244,
+     1.49,
+     -1.515
+    ],
+    "target": [
+     -0.357,
+     1.41,
+     -3.544
+    ],
+    "fov": 34,
+    "portrait": {
+     "position": [
+      -0.317,
+      1.51,
+      -0.919
+     ],
+     "target": [
+      0.0,
+      1.29,
+      -3.5
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "samurai",
+   "position": [
+    1.4,
+    0.98,
+    -2.9
+   ],
+   "rotationY": -0.28,
+   "style": "concrete",
+   "prefer": "samurai",
+   "group": 2,
+   "view": {
+    "id": "case-samurai",
+    "label": "Samurai",
+    "position": [
+     0.619,
+     1.49,
+     -1.059
+    ],
+    "target": [
+     1.069,
+     1.41,
+     -3.041
+    ],
+    "fov": 34,
+    "portrait": {
+     "position": [
+      0.384,
+      1.51,
+      -0.507
+     ],
+     "target": [
+      1.4,
+      1.29,
+      -2.9
+     ],
+     "fov": 42
+    }
+   }
+  }
+ ],
+ "portals": [
+  {
+   "id": "hall",
+   "to": "hall",
+   "label": "The Rotunda",
+   "position": [
+    0,
+    0,
+    0.6
+   ],
+   "size": [
+    3.6,
+    6.4,
+    1.2
+   ],
+   "rotationY": 0,
+   "leave": {
+    "id": "to-hall",
+    "label": "The Rotunda",
+    "position": [
+     0.0,
+     1.6,
+     -5.0
+    ],
+    "target": [
+     0.0,
+     2.5,
+     6.0
+    ],
+    "fov": 46,
+    "portrait": {
+     "position": [
+      0.0,
+      1.6,
+      -5.0
+     ],
+     "target": [
+      0.0,
+      2.6,
+      6.0
+     ],
+     "fov": 62
+    }
+   },
+   "arrive": {
+    "id": "from-chroma",
+    "label": "The Rotunda",
+    "position": [
+     10.559,
+     1.55,
+     -8.25
+    ],
+    "target": [
+     0.0,
+     1.6,
+     0.0
+    ],
+    "fov": 40,
+    "portrait": {
+     "position": [
+      10.559,
+      1.55,
+      -8.25
+     ],
+     "fov": 52
+    }
+   }
+  }
+ ],
+ "walk": [
+  [
+   -1.4,
+   1.2
+  ],
+  [
+   1.4,
+   1.2
+  ],
+  [
+   1.4,
+   -0.5
+  ],
+  [
+   6.4,
+   -0.5
+  ],
+  [
+   6.4,
+   -5.2
+  ],
+  [
+   -6.4,
+   -5.2
+  ],
+  [
+   -6.4,
+   -0.5
+  ],
+  [
+   -1.4,
+   -0.5
+  ]
+ ],
+ "credits": [
+  {
+   "what": "Concrete Wall 006, Brushed Concrete",
+   "from": "polyhaven.com",
+   "licence": "CC0"
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "id": "inaugural",
+ "version": 1798680909,
+ "name": "The Inaugural Collection",
+ "origin": [
+  15.525,
+  0,
+  3.871
+ ],
+ "rotationY": -1.81514,
+ "glb": "/museum/rooms/inaugural/inaugural.glb",
+ "lightmaps": [
+  {
+   "base": "/museum/rooms/inaugural/lm0-base.webp",
+   "groups": "/museum/rooms/inaugural/lm0-groups.webp",
+   "baseScale": 3.811,
+   "groupScale": 4.0
+  }
+ ],
+ "groups": [
+  {
+   "name": "upper row",
+   "color": "#ffeed8",
+   "day": 1.25,
+   "night": 0.9
+  },
+  {
+   "name": "lower row",
+   "color": "#ffeed8",
+   "day": 1.25,
+   "night": 0.9
+  },
+  {
+   "name": "house light",
+   "color": "#ffe8cc",
+   "day": 1.75,
+   "night": 0.25
+  }
+ ],
+ "dayLevel": 1.35,
+ "nightLevel": 1.2,
+ "probe": {
+  "url": "/museum/rooms/inaugural/probe.webp",
+  "position": [
+   0,
+   1.7,
+   -4.300000000000001
+  ],
+  "min": [
+   -3.196,
+   0.0,
+   -0.001
+  ],
+  "max": [
+   3.196,
+   3.75,
+   -8.949
+  ]
+ },
+ "background": "#1a100c",
+ "views": [
+  {
+   "id": "entrance",
+   "label": "The Inaugural Collection",
+   "position": [
+    0.0,
+    1.86,
+    -0.65
+   ],
+   "target": [
+    0.0,
+    1.9,
+    -6.7
+   ],
+   "fov": 38,
+   "portrait": {
+    "position": [
+     0.0,
+     1.8,
+     -0.65
+    ],
+    "target": [
+     0.0,
+     1.8,
+     -6.7
+    ],
+    "fov": 52
+   }
+  }
+ ],
+ "portals": [],
+ "cases": [
+  {
+   "id": "mufasa",
+   "position": [
+    -1.96,
+    2.64,
+    -7.238
+   ],
+   "rotationY": 0,
+   "style": "frame",
+   "prefer": "mufasa",
+   "group": 0,
+   "view": {
+    "id": "case-mufasa",
+    "label": "Mufasa",
+    "position": [
+     -1.8,
+     2.66,
+     -5.5
+    ],
+    "target": [
+     -1.74,
+     2.62,
+     -7.25
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      -1.96,
+      2.54,
+      -5.25
+     ],
+     "target": [
+      -1.96,
+      2.42,
+      -7.25
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "scar",
+   "position": [
+    -0.98,
+    2.64,
+    -7.238
+   ],
+   "rotationY": 0,
+   "style": "frame",
+   "prefer": "scar",
+   "group": 0,
+   "view": {
+    "id": "case-scar",
+    "label": "Scar",
+    "position": [
+     -0.82,
+     2.66,
+     -5.5
+    ],
+    "target": [
+     -0.76,
+     2.62,
+     -7.25
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      -0.98,
+      2.54,
+      -5.25
+     ],
+     "target": [
+      -0.98,
+      2.42,
+      -7.25
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "the-godfather-watch",
+   "position": [
+    0.0,
+    2.64,
+    -7.238
+   ],
+   "rotationY": 0,
+   "style": "frame",
+   "prefer": "the-godfather-watch",
+   "group": 0,
+   "view": {
+    "id": "case-the-godfather-watch",
+    "label": "The Godfather Watch",
+    "position": [
+     0.16,
+     2.66,
+     -5.5
+    ],
+    "target": [
+     0.22,
+     2.62,
+     -7.25
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      0.0,
+      2.54,
+      -5.25
+     ],
+     "target": [
+      0.0,
+      2.42,
+      -7.25
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "the-kiss",
+   "position": [
+    0.98,
+    2.64,
+    -7.238
+   ],
+   "rotationY": 0,
+   "style": "frame",
+   "prefer": "the-kiss",
+   "group": 0,
+   "view": {
+    "id": "case-the-kiss",
+    "label": "The Kiss",
+    "position": [
+     1.14,
+     2.66,
+     -5.5
+    ],
+    "target": [
+     1.2,
+     2.62,
+     -7.25
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      0.98,
+      2.54,
+      -5.25
+     ],
+     "target": [
+      0.98,
+      2.42,
+      -7.25
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "james-bond",
+   "position": [
+    1.96,
+    2.64,
+    -7.238
+   ],
+   "rotationY": 0,
+   "style": "frame",
+   "prefer": "james-bond",
+   "group": 0,
+   "view": {
+    "id": "case-james-bond",
+    "label": "James Bond",
+    "position": [
+     2.12,
+     2.66,
+     -5.5
+    ],
+    "target": [
+     2.18,
+     2.62,
+     -7.25
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      1.96,
+      2.54,
+      -5.25
+     ],
+     "target": [
+      1.96,
+      2.42,
+      -7.25
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "money-making-g",
+   "position": [
+    -1.47,
+    1.62,
+    -7.238
+   ],
+   "rotationY": 0,
+   "style": "frame",
+   "prefer": "money-making-g",
+   "group": 1,
+   "view": {
+    "id": "case-money-making-g",
+    "label": "Money Making G",
+    "position": [
+     -1.31,
+     1.64,
+     -5.5
+    ],
+    "target": [
+     -1.25,
+     1.6,
+     -7.25
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      -1.47,
+      1.52,
+      -5.25
+     ],
+     "target": [
+      -1.47,
+      1.4,
+      -7.25
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "smooth-criminal",
+   "position": [
+    -0.49,
+    1.62,
+    -7.238
+   ],
+   "rotationY": 0,
+   "style": "frame",
+   "prefer": "smooth-criminal",
+   "group": 1,
+   "view": {
+    "id": "case-smooth-criminal",
+    "label": "Smooth Criminal",
+    "position": [
+     -0.33,
+     1.64,
+     -5.5
+    ],
+    "target": [
+     -0.27,
+     1.6,
+     -7.25
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      -0.49,
+      1.52,
+      -5.25
+     ],
+     "target": [
+      -0.49,
+      1.4,
+      -7.25
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "the-eyes-chico-they-never-lie",
+   "position": [
+    0.49,
+    1.62,
+    -7.238
+   ],
+   "rotationY": 0,
+   "style": "frame",
+   "prefer": "the-eyes-chico-they-never-lie",
+   "group": 1,
+   "view": {
+    "id": "case-the-eyes-chico-they-never-lie",
+    "label": "The Eyes Chico, They Never Lie",
+    "position": [
+     0.65,
+     1.64,
+     -5.5
+    ],
+    "target": [
+     0.71,
+     1.6,
+     -7.25
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      0.49,
+      1.52,
+      -5.25
+     ],
+     "target": [
+      0.49,
+      1.4,
+      -7.25
+     ],
+     "fov": 42
+    }
+   }
+  },
+  {
+   "id": "melted-ice",
+   "position": [
+    1.47,
+    1.62,
+    -7.238
+   ],
+   "rotationY": 0,
+   "style": "frame",
+   "prefer": "melted-ice",
+   "group": 1,
+   "view": {
+    "id": "case-melted-ice",
+    "label": "Melted Time",
+    "position": [
+     1.63,
+     1.64,
+     -5.5
+    ],
+    "target": [
+     1.69,
+     1.6,
+     -7.25
+    ],
+    "fov": 36,
+    "portrait": {
+     "position": [
+      1.47,
+      1.52,
+      -5.25
+     ],
+     "target": [
+      1.47,
+      1.4,
+      -7.25
+     ],
+     "fov": 42
+    }
+   }
+  }
+ ]
+}

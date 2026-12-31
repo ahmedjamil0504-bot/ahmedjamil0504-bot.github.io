@@ -1,0 +1,116 @@
+{
+ "handle": "control-of-poseidon",
+ "kind": "kit",
+ "glb": "/museum/watches/kit.glb",
+ "version": 1,
+ "textures": {
+  "dial": "/museum/watches/control-of-poseidon/dial.webp",
+  "dialNormal": "/museum/watches/control-of-poseidon/dial-normal.webp",
+  "dialOrm": "/museum/watches/control-of-poseidon/dial-orm.webp",
+  "rotor": "/museum/watches/control-of-poseidon/rotor.webp",
+  "rotorNormal": "/museum/watches/control-of-poseidon/rotor-normal.webp",
+  "movement": "/museum/watches/shared/movement.webp"
+ },
+ "strap": {
+  "color": "#f6f4f1",
+  "roughness": 0.5,
+  "stitch": "#f4efe6",
+  "lining": "#c9a47c"
+ },
+ "metal": "gold",
+ "backRing": "black",
+ "hands": {
+  "living": true,
+  "hz": 3
+ },
+ "diameterMm": 40,
+ "trueBack": true,
+ "hubUnseen": true,
+ "rendered": 0.91,
+ "notes": [
+  {
+   "part": "dial",
+   "label": "Dial",
+   "basis": "approximation",
+   "note": "Taken from ArtePolso's own digital rendering of this watch, straightened. The paint under the hands comes from two close photographs, except a soft blur at their centre. The rendering is not the painting: brushstrokes and colours can differ."
+  },
+  {
+   "part": "hands",
+   "label": "Hands",
+   "basis": "photograph",
+   "note": "Outline measured from photographs of the same hands. Their height above the dial is estimated from the shadows they cast."
+  },
+  {
+   "part": "strap",
+   "label": "Strap",
+   "basis": "photograph",
+   "note": "Lengths, holes, seam and stamps measured from a photograph of the same strap on another watch in the collection."
+  },
+  {
+   "part": "rotor",
+   "label": "Rotor",
+   "basis": "approximation",
+   "note": "Shape from photographs of the same rotor on another watch in the collection. This watch has not been photographed from behind. ArtePolso has confirmed the name in the engraving; the layout follows the other watches."
+  },
+  {
+   "part": "case",
+   "label": "Case",
+   "basis": "cad",
+   "note": "Shape and proportions from the technical drawing. Edges are softened by about 0.05 mm, as polishing does; the drawing has them perfectly sharp."
+  },
+  {
+   "part": "bezel",
+   "label": "Bezel",
+   "basis": "cad",
+   "note": "Shape from the technical drawing. The engraving ARTEPOLSO and ART ON THE WRIST is placed from photographs; its depth is estimated."
+  },
+  {
+   "part": "rehaut",
+   "label": "Inner ring",
+   "basis": "cad",
+   "note": "The polished wall between dial and crystal, 2.6 mm high in the drawing. It mirrors the picture as it does in the photographs."
+  },
+  {
+   "part": "crystal",
+   "label": "Sapphire crystal",
+   "basis": "cad",
+   "note": "Thickness and edge from the technical drawing. How strongly it reflects is judged from photographs."
+  },
+  {
+   "part": "crown",
+   "label": "Crown",
+   "basis": "cad",
+   "note": "Shape and teeth from the technical drawing. The emblem is redrawn from photographs; its height is estimated."
+  },
+  {
+   "part": "caseback",
+   "label": "Caseback",
+   "basis": "cad",
+   "note": "Ring, six notches and rear crystal from the technical drawing. The lettering is redrawn from photographs. The colour of the ring and the angle of the lettering follow ArtePolso's renderings."
+  },
+  {
+   "part": "gold",
+   "label": "Gold tone",
+   "basis": "photograph",
+   "note": "Set after ArtePolso's own renderings of the watches."
+  },
+  {
+   "part": "movement",
+   "label": "NH35 movement",
+   "basis": "approximation",
+   "note": "Layout and surface from a photograph of the open side. Heights inside the movement are estimated, and the part under the rotor is not seen."
+  },
+  {
+   "part": "balance",
+   "label": "Balance wheel",
+   "basis": "approximation",
+   "note": "Position from a photograph, form simplified. It swings at the movement's rate of 21,600 beats an hour."
+  },
+  {
+   "part": "buckle",
+   "label": "Buckle",
+   "basis": "photograph",
+   "note": "Measured from photographs of the strap laid flat and one close view. The side view is estimated."
+  }
+ ]
+}
